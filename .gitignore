@@ -1,0 +1,13 @@
+# compiled binaries
+pack
+unpack
+pack.exe
+unpack.exe
+
+# build artifacts
+*.o
+*.out
+
+# IDE folders
+.vscode/
+.idea/
